@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zagrożenia Socjalne – Prezentacja</title>
+
+<style>
+:root{
+    --bg:#f4f6f9;
+    --text:#333;
+    --card:#ffffff;
+}
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+    transition:0.4s;
+}
+
+.dark{
+    --bg:#1e1e1e;
+    --text:#f1f1f1;
+    --card:#2c2c2c;
+}
+
+header{
+    background:#2c3e50;
+    color:white;
+    padding:50px;
+    text-align:center;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    background:#1abc9c;
+    color:white;
+    cursor:pointer;
+    border-radius:6px;
+    margin-top:10px;
+}
+
+nav{
+    background:#34495e;
+    padding:12px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    background:var(--card);
+    margin:40px;
+    padding:50px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#2c3e50;
+}
+
+.gallery{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.gallery img{
+    width:300px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.audio-box{
+    text-align:center;
+    margin-top:20px;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    section{margin:20px; padding:25px;}
+    .gallery img{width:100%;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Zagrożenia Socjalne</h1>
+<p>Prezentacja</p>
+<button onclick="toggleDark()">🌙 Tryb Ciemny</button>
+</header>
+
+<nav>
+<a href="#wstep">Wstęp</a>
+<a href="#przyczyny">Przyczyny</a>
+<a href="#rodzaje">Rodzaje</a>
+<a href="#skutki">Skutki</a>
+<a href="#rozwiazania">Rozwiązania</a>
+<a href="#galeria">Zdjęcia</a>
+<a href="#audio">Nagranie</a>
+</nav>
+
+<section id="wstep">
+<h2>Wstęp</h2>
+<p>
+Zagrożenia socjalne to problemy, które dotyczą życia ludzi w społeczeństwie. 
+Wpływają one na warunki życia, zdrowie, bezpieczeństwo oraz możliwość rozwoju.
+</p>
+<p>
+W dzisiejszych czasach mimo rozwoju technologii i gospodarki wiele osób nadal 
+zmaga się z trudną sytuacją życiową. Dlatego ważne jest, aby rozumieć te problemy 
+i wiedzieć, jak można im zapobiegać.
+</p>
+</section>
+
+<section id="przyczyny">
+<h2>Przyczyny zagrożeń socjalnych</h2>
+<p>
+Jedną z głównych przyczyn jest bezrobocie. Brak pracy oznacza brak stałego dochodu, 
+co może prowadzić do ubóstwa.
+</p>
+<p>
+Inną przyczyną jest niski poziom wykształcenia. Osoby bez odpowiednich kwalifikacji 
+mają mniejsze szanse na znalezienie dobrze płatnej pracy.
+</p>
+<p>
+Czasami problemy wynikają także z trudnej sytuacji rodzinnej, choroby lub kryzysów gospodarczych.
+</p>
+</section>
+
+<section id="rodzaje">
+<h2>Rodzaje zagrożeń socjalnych</h2>
+<ul>
+<li><b>Bezrobocie</b> – brak pracy.</li>
+<li><b>Ubóstwo</b> – brak pieniędzy na podstawowe potrzeby.</li>
+<li><b>Bezdomność</b> – brak miejsca do mieszkania.</li>
+<li><b>Uzależnienia</b> – np. od alkoholu lub narkotyków.</li>
+<li><b>Przemoc</b> – szczególnie w rodzinie.</li>
+</ul>
+</section>
+
+<section id="skutki">
+<h2>Skutki zagrożeń socjalnych</h2>
+<p>
+Zagrożenia socjalne mogą prowadzić do pogorszenia zdrowia, stresu i depresji.
+</p>
+<p>
+Mogą też powodować wykluczenie społeczne, czyli sytuację, w której dana osoba 
+czuje się odrzucona i nie ma możliwości pełnego uczestnictwa w życiu społecznym.
+</p>
+<p>
+Problemy te wpływają nie tylko na pojedyncze osoby, ale również na całe społeczeństwo.
+</p>
+</section>
+
+<section id="rozwiazania">
+<h2>Jak można zapobiegać?</h2>
+<p>
+Państwo powinno tworzyć nowe miejsca pracy oraz wspierać osoby w trudnej sytuacji.
+</p>
+<p>
+Ważna jest także edukacja, która zwiększa szanse na dobrą pracę.
+</p>
+<p>
+Dużą rolę odgrywają organizacje charytatywne oraz pomoc społeczna.
+</p>
+</section>
+
+<section id="galeria">
+<h2>Galeria zdjęć</h2>
+<p>Tutaj możesz wstawić zdjęcia związane z tematem (np. pomoc społeczna, wolontariat, urząd pracy).</p>
+
+<div class="gallery">
+<img src="zdj1.jfif" alt="Zdjęcie 1">
+<img src="zdj2.png" alt="Zdjęcie 2">
+<img src="zdj3.jpg" alt="Zdjęcie 3">
+</div>
+</section>
+
+<section id="audio">
+<h2>Nagranie audio</h2>
+<p>Tutaj możesz dodać swoje nagranie, w którym omawiasz prezentację.</p>
+
+<div class="audio-box">
+<audio controls>
+<source src="Recording_join.mp3" type="audio/mpeg">
+Twoja przeglądarka nie obsługuje audio.
+</audio>
+</div>
+</section>
+
+<footer>
+Autor: Mateusz Urbanowicz | Klasa 8 | 2026
+</footer>
+
+<script>
+function toggleDark(){
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
